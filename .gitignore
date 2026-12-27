@@ -1,0 +1,25 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Environment variables & local secrets
+.env
+.env.*
+
+# Go compiled binaries & test output
+/chirpy
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
